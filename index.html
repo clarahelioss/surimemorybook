@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SURI – Our Little Memory Book ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Nunito:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Floating Subtle Hearts Container -->
+  <div id="floating-hearts" aria-hidden="true"></div>
+
+  <!-- Top Navigation & Optional Music Control -->
+  <header class="top-bar">
+    <a href="#home" class="brand-logo">
+      <span class="panda-badge"></span>
+      <span></span>
+    </a>
+
+    
+
+    <button id="music-toggle" class="music-btn" type="button" aria-pressed="false" title="">
+      <span class="music-icon" id="music-icon">🎵</span>
+      <span class="music-label" id="music-label">Play Music</span>
+    </button>
+  </header>
+
+  <!-- Optional Local Audio (Jika anda mahu letak fail lagu sendiri, namakan bgm.mp3 di dalam folder suri/ atau gunakan melodi piano lembut terbina dalam) -->
+  <audio id="bg-audio" loop preload="none">
+    <source src="bgm.mp3" type="audio/mpeg" />
+  </audio>
+
+  <main>
+    <!-- 2. HOMEPAGE – A LITTLE NOTE FOR SURI -->
+    <section id="home" class="hero-section section-reveal">
+      <div class="bamboo-decor bamboo-left" aria-hidden="true">
+        <svg viewBox="0 0 80 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="26" y="10" width="12" height="55" rx="6" fill="#A3B899" />
+          <rect x="26" y="70" width="12" height="60" rx="6" fill="#8FA885" />
+          <rect x="26" y="135" width="12" height="55" rx="6" fill="#A3B899" />
+          <rect x="26" y="195" width="12" height="55" rx="6" fill="#8FA885" />
+          <path d="M38 68 C55 52, 72 58, 66 72 C56 76, 44 74, 38 68 Z" fill="#8FA885" />
+          <path d="M26 132 C10 116, -2 124, 6 136 C16 140, 22 136, 26 132 Z" fill="#A3B899" />
+          <path d="M38 192 C58 178, 74 186, 64 198 C52 202, 42 197, 38 192 Z" fill="#8FA885" />
+        </svg>
+      </div>
+
+      <div class="hero-container">
+        <!-- Cute Animated Panda Mascot -->
+        <div class="hero-panda-wrapper">
+          <div class="sparkles" aria-hidden="true">
+            <span class="sparkle s1">✦</span>
+            <span class="sparkle s2">♡</span>
+            <span class="sparkle s3">✦</span>
+          </div>
+          <svg class="hero-panda-svg" viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi panda comel untuk Suri">
+            <!-- Ears -->
+            <circle class="panda-ear-left" cx="62" cy="54" r="24" fill="#4A3F35" />
+            <circle cx="62" cy="54" r="11" fill="#F8D7DA" opacity="0.6" />
+            <circle class="panda-ear-right" cx="158" cy="54" r="24" fill="#4A3F35" />
+            <circle cx="158" cy="54" r="11" fill="#F8D7DA" opacity="0.6" />
+            <!-- Body -->
+            <ellipse cx="110" cy="158" rx="54" ry="36" fill="#FFFFFF" stroke="#4A3F35" stroke-width="3.5" />
+            <path d="M62 146 Q110 168 158 146" fill="none" stroke="#4A3F35" stroke-width="14" stroke-linecap="round" />
+            <!-- Head -->
+            <ellipse cx="110" cy="96" rx="64" ry="54" fill="#FFFFFF" stroke="#4A3F35" stroke-width="3.5" />
+            <!-- Eye Patches -->
+            <ellipse cx="83" cy="94" rx="17" ry="14" transform="rotate(-18 83 94)" fill="#4A3F35" />
+            <ellipse cx="137" cy="94" rx="17" ry="14" transform="rotate(18 137 94)" fill="#4A3F35" />
+            <!-- Eyes -->
+            <circle cx="85" cy="93" r="6" fill="#FFFFFF" />
+            <circle cx="87" cy="91" r="2.5" fill="#4A3F35" />
+            <circle cx="135" cy="93" r="6" fill="#FFFFFF" />
+            <circle cx="133" cy="91" r="2.5" fill="#4A3F35" />
+            <!-- Blush -->
+            <ellipse cx="68" cy="112" rx="10" ry="6" fill="#F6B8C3" opacity="0.85" />
+            <ellipse cx="152" cy="112" rx="10" ry="6" fill="#F6B8C3" opacity="0.85" />
+            <!-- Nose & Smile -->
+            <ellipse cx="110" cy="107" rx="7" ry="5" fill="#4A3F35" />
+            <path d="M101 115 Q110 123 119 115" fill="none" stroke="#4A3F35" stroke-width="3" stroke-linecap="round" />
+            <!-- Paws holding a tiny heart -->
+            <ellipse class="panda-paw-left" cx="84" cy="156" rx="16" ry="13" fill="#4A3F35" />
+            <ellipse class="panda-paw-right" cx="136" cy="156" rx="16" ry="13" fill="#4A3F35" />
+            <path class="panda-heart" d="M110 168 C110 168 92 155 92 144 C92 137 98 133 104 136 C107 137.5 110 141 110 141 C110 141 113 137.5 116 136 C122 133 128 137 128 144 C128 155 110 168 110 168 Z" fill="#F29CB0" stroke="#4A3F35" stroke-width="2" />
+          </svg>
+        </div>
+
+        <span class="pill-tag">Our Little Memory Book</span>
+        <h1 class="hero-title">Untuk Awak, Suri ♡</h1>
+        <p class="hero-subtitle">Terima kasih untuk semuanya, Si Comel</p>
+
+        <a href="#gallery" class="primary-btn">
+          <span>Polaroid Kita</span>
+          <span class="btn-arrow">↓</span>
+        </a>
+
+        <!-- Personal Letter Card -->
+        <article class="letter-card">
+          <div class="washi-tape tape-top" aria-hidden="true"></div>
+          <div class="letter-header">
+            <span class="letter-stamp">💌 Kepada, Suriati binti Hassan</span>
+            <span class="letter-doodle">♡ ✦ ♡</span>
+          </div>
+          <div class="letter-body">
+            <p>Assalamualaikum Suri!</p>
+            <p>Kalau awak tengah baca ni, saya cuma nak awak tahu yang saya sangat hargai setiap masa yang kita pernah luangkan bersama.</p>
+            <p>Dah 8 bulan kita kenal, dan sepanjang masa tu banyak sangat kenangan yang kita dah cipta.</p>
+            <p>Kita mungkin akan cuti sekejap selama sebulan, tapi ini bukan pengakhiran apa-apa. Saya percaya setiap perjalanan ada waktunya sendiri.</p>
+            <p>Terima kasih sebab menjadi sebahagian daripada cerita saya. Semoga Allah sentiasa memudahkan urusan kita</p>
+            <p class="letter-closing">Akhir kata, jaga diri awak dan sentiasa jangan lupa breakfast ♡</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. OUR MEMORY GALLERY -->
+    <section id="gallery" class="gallery-section section-reveal">
+      <div class="section-header">
+        <span class="section-kicker">📸 Scrapbook &amp; Polaroids</span>
+        <h2 class="section-title">Our Memory Gallery</h2>
+        <p class="section-desc">Setiap gambar menyimpan cerita kecil yang takkan pernah hilang.</p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="category-tabs" role="tablist" aria-label="Kategori Galeri Kenangan">
+        <button class="tab-btn active" data-category="all" role="tab" aria-selected="true">All Memories ✨</button>
+        <button class="tab-btn" data-category="hiking" role="tab" aria-selected="false">🥾 Hiking</button>
+        <button class="tab-btn" data-category="food" role="tab" aria-selected="false">🍜 Makan-Makan</button>
+        <button class="tab-btn" data-category="random" role="tab" aria-selected="false">📷 Kecomelan Suri</button>
+        <button class="tab-btn" data-category="favourite" role="tab" aria-selected="false">💖 Chef Suri</button>
+      </div>
+
+      <!-- Dynamic Gallery Container (Populated cleanly from js/script.js manifest) -->
+      <div id="gallery-container" class="gallery-wrapper"></div>
+    </section>
+
+    <!-- 4. OUR LITTLE TIMELINE -->
+    <section id="timeline" class="timeline-section section-reveal">
+      <div class="section-header">
+        <span class="section-kicker">🌿 8 Months Journey</span>
+        <h2 class="section-title">Our Little Timeline</h2>
+        <p class="section-desc"></p>
+      </div>
+
+      <div id="timeline-container" class="timeline-track"></div>
+    </section>
+
+    <!-- 5. A LITTLE PANDA CORNER -->
+    <section id="panda-corner" class="panda-section section-reveal">
+      <div class="section-header">
+        <span class="section-kicker">🎋 Specially For Suri</span>
+        <h2 class="section-title">A Little Panda Corner</h2>
+        <p class="section-desc">Sebab awak kan comel macam panda, ini khas untuk menceriakan hari awak.</p>
+      </div>
+
+      <div class="panda-grid">
+        <!-- Panda 1: Holding Bamboo -->
+        <div class="panda-card">
+          <div class="panda-illustration">
+            <svg viewBox="0 0 180 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Panda memegang buluh">
+              <!-- Bamboo Stick -->
+              <g class="gentle-sway">
+                <rect x="128" y="20" width="10" height="130" rx="5" fill="#8FA885" />
+                <line x1="128" y1="55" x2="138" y2="55" stroke="#6E8764" stroke-width="2.5" />
+                <line x1="128" y1="95" x2="138" y2="95" stroke="#6E8764" stroke-width="2.5" />
+                <path d="M138 45 C154 32, 168 38, 160 50 C150 53, 142 50, 138 45 Z" fill="#8FA885" />
+                <path d="M128 78 C112 66, 100 72, 108 82 C116 85, 124 82, 128 78 Z" fill="#A3B899" />
+              </g>
+              <!-- Ears -->
+              <circle cx="52" cy="48" r="19" fill="#4A3F35" />
+              <circle cx="118" cy="48" r="19" fill="#4A3F35" />
+              <!-- Body -->
+              <ellipse cx="85" cy="130" rx="42" ry="30" fill="#FFFFFF" stroke="#4A3F35" stroke-width="3" />
+              <!-- Head -->
+              <ellipse cx="85" cy="82" rx="48" ry="42" fill="#FFFFFF" stroke="#4A3F35" stroke-width="3" />
+              <!-- Eyes -->
+              <ellipse cx="66" cy="80" rx="13" ry="11" transform="rotate(-15 66 80)" fill="#4A3F35" />
+              <ellipse cx="104" cy="80" rx="13" ry="11" transform="rotate(15 104 80)" fill="#4A3F35" />
+              <circle cx="68" cy="79" r="4.5" fill="#FFFFFF" />
+              <circle cx="102" cy="79" r="4.5" fill="#FFFFFF" />
+              <!-- Blush & Smile -->
+              <ellipse cx="55" cy="95" rx="8" ry="5" fill="#F6B8C3" />
+              <ellipse cx="115" cy="95" rx="8" ry="5" fill="#F6B8C3" />
+              <ellipse cx="85" cy="91" rx="5.5" ry="4" fill="#4A3F35" />
+              <path d="M78 98 Q85 105 92 98" fill="none" stroke="#4A3F35" stroke-width="2.5" stroke-linecap="round" />
+              <!-- Paws holding bamboo -->
+              <ellipse cx="114" cy="122" rx="14" ry="11" fill="#4A3F35" />
+              <ellipse cx="64" cy="132" rx="13" ry="11" fill="#4A3F35" />
+            </svg>
+          </div>
+          <h3>Bamboo Snack Time</h3>
+          <p>"Jangan lupa makan sedap-sedap dan jaga diri selalu tau!"</p>
+        </div>
+
+        <!-- Panda 2: Sleeping Panda -->
+        <div class="panda-card">
+          <div class="panda-illustration">
+            <svg viewBox="0 0 180 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Panda sedang tidur lena">
+              <!-- Floating Zzz -->
+              <text class="zzz-float z1" x="128" y="54" fill="#8C7365" font-family="Quicksand, sans-serif" font-weight="700" font-size="16">z</text>
+              <text class="zzz-float z2" x="140" y="40" fill="#8C7365" font-family="Quicksand, sans-serif" font-weight="700" font-size="20">Z</text>
+              <!-- Soft Pillow -->
+              <ellipse cx="90" cy="138" rx="68" ry="18" fill="#F8D7DA" />
+              <!-- Sleeping Body -->
+              <ellipse cx="98" cy="116" rx="52" ry="30" fill="#FFFFFF" stroke="#4A3F35" stroke-width="3" />
+              <path d="M84 87 Q98 118 88 145" fill="none" stroke="#4A3F35" stroke-width="14" stroke-linecap="round" />
+              <!-- Head Resting -->
+              <circle cx="48" cy="76" r="16" fill="#4A3F35" />
+              <circle cx="96" cy="74" r="16" fill="#4A3F35" />
+              <ellipse cx="72" cy="104" rx="42" ry="35" fill="#FFFFFF" stroke="#4A3F35" stroke-width="3" />
+              <!-- Closed Peaceful Eyes -->
+              <ellipse cx="56" cy="104" rx="11" ry="9" fill="#4A3F35" />
+              <path d="M50 105 Q56 110 62 105" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+              <ellipse cx="88" cy="104" rx="11" ry="9" fill="#4A3F35" />
+              <path d="M82 105 Q88 110 94 105" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+              <!-- Blush & Nose -->
+              <ellipse cx="47" cy="115" rx="7" ry="4.5" fill="#F6B8C3" />
+              <ellipse cx="97" cy="115" rx="7" ry="4.5" fill="#F6B8C3" />
+              <ellipse cx="72" cy="113" rx="5" ry="3.5" fill="#4A3F35" />
+              <path d="M68 120 Q72 123 76 120" fill="none" stroke="#4A3F35" stroke-width="2.2" stroke-linecap="round" />
+            </svg>
+          </div>
+          <h3>Cozy Rest Mode</h3>
+          <p>"Rehat secukupnya bila penat. You deserve all the peaceful days."</p>
+        </div>
+
+        <!-- Panda 3: Carrying a Little Heart -->
+        <div class="panda-card">
+          <div class="panda-illustration">
+            <svg viewBox="0 0 180 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Panda membawa hati kecil">
+              <!-- Ears -->
+              <circle cx="56" cy="46" r="19" fill="#4A3F35" />
+              <circle cx="124" cy="46" r="19" fill="#4A3F35" />
+              <!-- Body -->
+              <ellipse cx="90" cy="128" rx="44" ry="32" fill="#FFFFFF" stroke="#4A3F35" stroke-width="3" />
+              <!-- Head -->
+              <ellipse cx="90" cy="80" rx="50" ry="42" fill="#FFFFFF" stroke="#4A3F35" stroke-width="3" />
+              <!-- Eyes -->
+              <ellipse cx="70" cy="78" rx="13" ry="11" transform="rotate(-15 70 78)" fill="#4A3F35" />
+              <ellipse cx="110" cy="78" rx="13" ry="11" transform="rotate(15 110 78)" fill="#4A3F35" />
+              <circle cx="72" cy="76" r="4.5" fill="#FFFFFF" />
+              <circle cx="108" cy="76" r="4.5" fill="#FFFFFF" />
+              <!-- Blush & Happy Mouth -->
+              <ellipse cx="58" cy="93" rx="8" ry="5" fill="#F6B8C3" />
+              <ellipse cx="122" cy="93" rx="8" ry="5" fill="#F6B8C3" />
+              <ellipse cx="90" cy="89" rx="5.5" ry="4" fill="#4A3F35" />
+              <path d="M83 96 Q90 103 97 96" fill="none" stroke="#4A3F35" stroke-width="2.5" stroke-linecap="round" />
+              <!-- Paws & Floating Heart -->
+              <ellipse cx="68" cy="126" rx="13" ry="11" fill="#4A3F35" />
+              <ellipse cx="112" cy="126" rx="13" ry="11" fill="#4A3F35" />
+              <path class="heart-beat" d="M90 144 C90 144 71 130 71 118 C71 111 77 107 83 110 C86.5 111.8 90 115.5 90 115.5 C90 115.5 93.5 111.8 97 110 C103 107 109 111 109 118 C109 130 90 144 90 144 Z" fill="#F29CB0" stroke="#4A3F35" stroke-width="2.2" />
+            </svg>
+          </div>
+          <h3>A Little Heart For You</h3>
+          <p>"🐼"</p>
+        </div>
+      </div>
+
+      <!-- Optional Custom Panda Images Folder Strip -->
+      <div id="custom-panda-strip" class="custom-panda-strip"></div>
+
+      <div class="panda-cheer-box">
+        <button id="panda-cheer-btn" type="button" class="secondary-btn">
+          🐼 Tekan Sini
+        </button>
+        <p id="panda-cheer-text" class="panda-cheer-text" aria-live="polite">
+          🐼♡
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. A MESSAGE FOR THE FUTURE -->
+    <section id="future-note" class="future-section section-reveal">
+      <div class="future-card">
+        <div class="washi-tape tape-left" aria-hidden="true"></div>
+        <div class="washi-tape tape-right" aria-hidden="true"></div>
+        <span class="future-badge">✨ Chapter By Chapter</span>
+        <h2 class="future-title">Not Goodbye, Just See You Soon ♡</h2>
+        <div class="future-message">
+          <p>Sebulan mungkin terasa lama, tapi saya harap awak tahu yang semua kenangan kita tetap ada di sini.</p>
+          <p>Tak semua perkara perlu tergesa-gesa. Kita nikmati setiap perjalanan, hargai setiap detik dan semoga apa yang kita impikan akan menjadi kenyataan suatu hari nanti.</p>
+          <p class="future-highlight">In Sya Allah, this is just another chapter, not the end of our story.</p>
+        </div>
+        <div class="future-footer-icons" aria-hidden="true">
+          <span>🐼</span>
+          <span>🌿</span>
+          <span>♡</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with warmth &amp; gratitude for <strong>Suri</strong> ♡</p>
+    <p class="footer-sub">Our Little Memory Book • By Najmi</p>
+  </footer>
+
+  <!-- Lightbox Modal for Viewing Memories Fullscreen -->
+  <div id="lightbox-modal" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Paparan Gambar Penuh">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Tutup paparan gambar">✕</button>
+    <button id="lightbox-prev" class="lightbox-nav lightbox-prev" type="button" aria-label="Gambar sebelumnya">‹</button>
+    <div class="lightbox-content">
+      <div id="lightbox-media-box" class="lightbox-media-box"></div>
+      <div class="lightbox-meta">
+        <span id="lightbox-tag" class="lightbox-tag"></span>
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <span id="lightbox-date" class="lightbox-date"></span>
+      </div>
+    </div>
+    <button id="lightbox-next" class="lightbox-nav lightbox-next" type="button" aria-label="Gambar seterusnya">›</button>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Kembali ke atas" title="Kembali ke atas">
+    ↑
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
